@@ -1,0 +1,1 @@
+python structure_eval.py --exp-name qwen_finetune_pusher_eval --total-timesteps 12000

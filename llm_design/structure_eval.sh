@@ -1,0 +1,1 @@
+python structure_eval.py --exp-name gemini_structure_eval --total-timesteps 12000
