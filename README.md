@@ -1,4 +1,4 @@
-# Natural Selection via Foundation Models for Soft Robot Evolution (UNDER DEVELOPMENT)
+# Natural Selection via Foundation Models for Soft Robot Evolution
 
 This project is built upon the [Evogym](https://github.com/evogym/evogym) framework to generate data using genetic algorithms. The generated data is utilized to create inputs for language models (LLMs), and the performance of various LLMs is evaluated through provided scripts.
 
